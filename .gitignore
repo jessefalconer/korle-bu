@@ -44,3 +44,6 @@ config/secrets.yml
 # Ignore key files for decrypting credentials and more.
 /config/credentials/*.key
 
+
+# Claude Code local config
+/.claude/
